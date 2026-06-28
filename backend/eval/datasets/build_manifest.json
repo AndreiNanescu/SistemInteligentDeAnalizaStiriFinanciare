@@ -1,0 +1,659 @@
+{
+  "articles": {
+    "06351189-8671-4c84-b59c-816410d19099": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2929447/alphabet-googl-stock-falls-amid-market-uptick-what-investors-need-to-know?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2929447",
+      "text_len": 549
+    },
+    "0734ec13-57b4-4ed3-a45a-314b1fccddf4": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4914338-alphabet-now-is-the-time-to-raise-equity-agentic-ai-is-here-rating-upgrade",
+      "text_len": 2676
+    },
+    "083878e2-29a3-4a1f-ac31-b15101da551d": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/8-megacaps-with-more-attractive-riskreward-than-spacex-200682602",
+      "text_len": 5178
+    },
+    "0a3554a6-d046-499e-9172-efdfc863d1e2": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/famous-wall-street-tech-analyst-165202653.html",
+      "text_len": 2752
+    },
+    "0b620b6a-4fa7-4502-a304-6e0e953a9111": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-money-managers-chosen-favorite-112600308.html",
+      "text_len": 2483
+    },
+    "0c4261af-5564-4e94-a2d6-6eda6246932e": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-apple-aapl-tying-ai-075229929.html",
+      "text_len": 1797
+    },
+    "0ebfa96f-a709-4e98-8903-cdef6bf5ad1a": {
+      "status": "failed",
+      "url": "https://www.cnbc.com/2026/05/29/what-the-blue-origin-explosion-means-for-amazons-satellite-ambitions.html",
+      "reason": "too_short",
+      "len": 0
+    },
+    "1104810c-798f-40a3-b03c-3e8c750be825": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-tech-stocks-down-25-212000626.html",
+      "text_len": 2496
+    },
+    "1729a4ca-c377-42df-9486-8e998d0607d7": {
+      "status": "ok",
+      "url": "https://www.zacks.com/research-daily/2939337/top-research-reports-for-alphabet-broadcom-johnson-johnson?cid=CS-ZC-FT-research_daily-2939337",
+      "text_len": 549
+    },
+    "18ebe3ab-abb1-4610-b3f1-5106369670af": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-sets-sights-70-144141156.html",
+      "text_len": 6100
+    },
+    "1a93ad9c-48d4-48b0-a09a-9da41b18943a": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-jumps-11-western-digital-155942660.html",
+      "text_len": 2480
+    },
+    "255f9aa8-3929-43df-abe2-c4858261db12": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/entire-micron-investment-thesis-comes-202000549.html",
+      "text_len": 2448
+    },
+    "28b128a8-8893-4bf9-a679-53aaa73d8f3c": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916589-apples-iphone-18-price-hike-is-bullish",
+      "text_len": 1756
+    },
+    "2944d440-1f75-4a44-bec7-e92221c6b2f9": {
+      "status": "ok",
+      "url": "https://www.investorideas.com/news/2026/technology/06181-intel-apple-chip-partnership.asp",
+      "text_len": 4352
+    },
+    "2d1417d7-afe3-4ceb-b12f-c894e15a2474": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4915429-apple-4-potential-headwinds",
+      "text_len": 1979
+    },
+    "2db71e11-2492-4050-b0f1-930b341815a3": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/expect-corrections-don-t-rely-222154839.html",
+      "text_len": 2572
+    },
+    "317d73ec-bfbc-488e-bdf7-5fad0b6fe3c9": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/energy/articles/nuclear-power-having-moment-3-190500934.html",
+      "text_len": 2747
+    },
+    "3362959c-53eb-45a1-b481-b7f521f350e4": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/teslas-highbeta-bounce-masks-deeper-questions-about-fsd-and-margins-200682432",
+      "text_len": 26031
+    },
+    "37dcc247-d188-47c8-afa4-403d1602b61e": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/Opinion/26/05/52891278/the-sp-hit-a-record-while-8-of-11-sectors-fell",
+      "text_len": 4982
+    },
+    "39dc2c12-1781-4e6d-824a-de36656db04b": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/longtime-spacex-investor-cathie-wood-223000003.html",
+      "text_len": 2403
+    },
+    "39e63b17-44ee-4813-ab66-48d766cc2f5c": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-reveals-d-see-065549460.html",
+      "text_len": 1649
+    },
+    "3e366836-687a-4529-9216-703c00c1a059": {
+      "status": "ok",
+      "url": "https://www.cnbc.com/2026/06/14/charlie-javice-reportedly-seeking-a-pardon-from-trump-.html",
+      "text_len": 1093
+    },
+    "42b29bf0-6474-447c-90ac-ce6ccbcbc8fd": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-stock-turn-10-155000008.html",
+      "text_len": 2594
+    },
+    "42c3c94e-1ef4-4deb-ba24-88fc677a4b14": {
+      "status": "ok",
+      "url": "https://www.manilatimes.net/2026/06/20/tmt-newswire/pr-newswire/xiao-i-corporation-provides-update-on-first-instance-rulings-in-patent-litigation-against-apple-company-intends-to-appeal-to-the-supreme-peoples-court/2369294",
+      "text_len": 5761
+    },
+    "43e12d14-6bb2-40c6-995b-52fe3e68ea57": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-ai-stock-im-buying-225800110.html",
+      "text_len": 2739
+    },
+    "4517b6b2-a4cb-421c-9382-273303799e2f": {
+      "status": "failed",
+      "url": "https://www.cnbc.com/2026/06/22/apple-is-a-notable-outlier-in-mondays-drubbing-of-mega-cap-tech-stocks-.html",
+      "reason": "too_short",
+      "len": 0
+    },
+    "4571ce1a-573e-4a3c-bf87-f5d9745b8a34": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/jpmorgan-chase-co-jpm-among-the-10-best-blue-chip-stocks-to-buy-for-your-retirement-portfolio-1769611/",
+      "text_len": 3437
+    },
+    "4630fc6f-c490-46dd-8ce3-d36aa3e55dc6": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-joins-debt-fueled-infrastructure-142143606.html",
+      "text_len": 2492
+    },
+    "47ad6414-fc7d-40cf-ac27-f7b3c53b7eef": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/prediction-16-words-ibm-prove-130606922.html",
+      "text_len": 2962
+    },
+    "4afd9c85-7cb7-472d-bf35-8b03d9149606": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4908898-microsoft-the-190b-ai-infrastructure-trap-implies-20-percent-downside",
+      "text_len": 1911
+    },
+    "4bb7808c-9e5f-4c75-870a-40a8f6d90258": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/apple-inc-aapl-is-a-top-stock-in-ken-griffins-portfolio-1779873/",
+      "text_len": 3437
+    },
+    "54e6bc47-8d5f-4eea-907b-3cbca1660e65": {
+      "status": "ok",
+      "url": "https://www.cnbc.com/2026/06/23/tech-stocks-sell-off-mag7-samsung-sk-hynix.html",
+      "text_len": 1201
+    },
+    "54e7abff-cce5-4608-a694-6f3cefec78d9": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stock-down-every-time-171100344.html",
+      "text_len": 2811
+    },
+    "573f652e-8e63-4b59-8247-658b555dc9af": {
+      "status": "failed",
+      "url": "https://www.cnbc.com/2026/06/16/lilly-opens-its-checkbook-again-and-an-insider-buy-at-broadcom-captures-our-attention.html",
+      "reason": "too_short",
+      "len": 0
+    },
+    "5c52ddb0-cc49-4df3-a9fa-acb4f216d172": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/05/52886081/jamie-dimon-blasts-brian-armstrong-over-clarity-act-you-are-full-of",
+      "text_len": 2389
+    },
+    "5febc4c2-4545-45e5-94ac-a2ba7bd73c20": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4906676-tenable-holdings-inc-tenb-presents-at-j-p-morgan-54th-annual-global-technology-media-and",
+      "text_len": 323
+    },
+    "611ad792-dcd4-4ec9-9fd6-1c1988f49182": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/company-could-become-nvidia-ai-212000227.html",
+      "text_len": 2784
+    },
+    "61282bfa-71df-43a1-885b-77eec14d2331": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916289-apple-memory-crisis-should-not-unravel-its-advance",
+      "text_len": 2192
+    },
+    "67859e02-1660-4eca-abef-b3946e847ec8": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meet-unstoppable-stock-obliterated-nvidia-094400545.html",
+      "text_len": 2434
+    },
+    "67dfb14a-7fc7-4fed-94f0-9b7e0e6e64f3": {
+      "status": "ok",
+      "url": "https://www.manilatimes.net/2026/06/22/tmt-newswire/media-outreach-newswire/hong-kongs-ai-adoption-outpaces-organizational-change-microsoft-work-trend-index-2026-finds/2369728",
+      "text_len": 10605
+    },
+    "68df3a0b-40d4-4533-a2e2-fc8a259026ce": {
+      "status": "ok",
+      "url": "https://thesmartinvestor.com.sg/own-an-iphone-why-you-need-to-own-the-business-and-not-just-the-phone/",
+      "text_len": 6035
+    },
+    "68f9aacd-5c41-4c37-ae02-d02f4072e211": {
+      "status": "ok",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-sectors-drive-modest-gains-as-investors-await-major-after-hours-earnings/62470/",
+      "text_len": 4220
+    },
+    "6d4b20f2-ee7c-4fb4-a896-57526f261d31": {
+      "status": "ok",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/dow-edges-higher-as-retail-and-consumer-sectors-shine-but-tech-and-energy-drag-sp-500-and-nasdaq-lower/62421/",
+      "text_len": 4575
+    },
+    "6dc7c7a4-4f47-4586-96ed-4976d0349794": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/here-is-why-jd-com-jd-is-one-of-the-cheap-nasdaq-stocks-to-buy-right-now-1768815/",
+      "text_len": 3437
+    },
+    "6e1b0ca9-eab5-49e8-8f75-965827bedbf4": {
+      "status": "ok",
+      "url": "https://www.businessinsider.com/business-insider-editors-discuss-spacexs-historic-public-debut-2026-6",
+      "text_len": 40046
+    },
+    "6f7518a3-9dfb-43a1-955d-b5d61ae68f90": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-ceo-says-ai-changed-130300988.html",
+      "text_len": 2430
+    },
+    "6f7d9a04-1ad0-4f65-9811-ee54962c055b": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4908578-baron-opportunity-fund-q1-2026-shareholder-letter",
+      "text_len": 41722
+    },
+    "6feb5438-2d01-4a1b-941e-b9a5e52c12f4": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916797-nvidia-ai-driven-investment-ecosystem",
+      "text_len": 2510
+    },
+    "707f39bb-7a9e-4575-ab52-e79967489914": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-buy-now-wall-170523979.html",
+      "text_len": 2542
+    },
+    "7179fa4a-941f-4157-8822-cf04e5dc56c1": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/missed-first-ai-wave-3-190100760.html",
+      "text_len": 2625
+    },
+    "72dcae5e-d576-4bbc-aec2-b8e19264843e": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2937559/alphabet-googl-outpaces-stock-market-gains-what-you-should-know?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2937559",
+      "text_len": 549
+    },
+    "73d2d427-828d-4594-b10f-24927040c1cb": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/nvidia-corporation-nvda-invests-in-a-10b-ai-buildout-initiative-1784030/",
+      "text_len": 3437
+    },
+    "73d73583-22fb-439a-9fd7-0efdd0459036": {
+      "status": "ok",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-sp-500-nasdaq-close-lower-dragged-by-alphabet-and-megacap-tech-focus-on-iran/articleshow/131920115.cms",
+      "text_len": 2806
+    },
+    "7408bc82-6376-4f56-b561-7eb964306668": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/missed-ai-memory-rally-3-165000542.html",
+      "text_len": 2524
+    },
+    "74207bdb-f857-40b9-b2ec-2344288b9b1b": {
+      "status": "ok",
+      "url": "https://fortune.com/2026/06/17/when-will-apple-release-new-iphone-air/",
+      "text_len": 3524
+    },
+    "76a276b1-c5d2-4f22-81f9-8766b6ef8468": {
+      "status": "ok",
+      "url": "https://www.cnbc.com/2026/05/26/spacex-tesla-merger-chatter-reignites-as-musk-rocket-company-nears-ipo.html",
+      "text_len": 6520
+    },
+    "778a7a20-4467-490b-b4b6-a43647361972": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/near-52-week-low-dominos-170200397.html",
+      "text_len": 2648
+    },
+    "7a75af67-ca03-4eed-ac77-d9deb11f2245": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916550-microsoft-market-is-missing-the-big-picture",
+      "text_len": 2821
+    },
+    "7ae82756-bf34-44ee-977c-f12ce85ac968": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/5-best-nasdaq-stocks-with-high-upside-potential-1784595/",
+      "text_len": 3437
+    },
+    "7fa4818c-8b25-4558-aba1-05ff737f1186": {
+      "status": "ok",
+      "url": "https://thesmartinvestor.com.sg/dbs-vs-nvidia-which-one-protects-your-wealth-better/",
+      "text_len": 6161
+    },
+    "80253770-6d5b-4c00-870a-f18c866b3700": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/20-warren-buffett-led-berkshire-170500504.html",
+      "text_len": 2528
+    },
+    "810dd02a-df02-4c83-912c-f3e44fdd7f45": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-ticket-becoming-millionaire-190500437.html",
+      "text_len": 2549
+    },
+    "81748a70-38a8-4e63-a84a-48e630c952ec": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-ceo-175953605.html",
+      "text_len": 2556
+    },
+    "81cefd44-275a-4407-9bd6-5cd3f196bfd0": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-extending-ai-infrastructure-143444073.html",
+      "text_len": 1894
+    },
+    "84451d3d-3325-42c3-958d-e95c49aef884": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916165-nvidia-3-reasons-why-the-stock-will-continue-to-trail-the-market",
+      "text_len": 2089
+    },
+    "863bb671-9e79-4bd0-a861-ebdb97fad0e3": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2941064/alphabet-googl-falls-more-steeply-than-broader-market-what-investors-need-to-know?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2941064",
+      "text_len": 549
+    },
+    "892bf5e5-ce20-4c74-9f7a-c3dcf5c52fc2": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/alphabet-googl-addresses-public-concerns-around-self-driving-cars-1784997/",
+      "text_len": 3437
+    },
+    "894758af-a67e-416d-995f-d3867ab0a383": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/next-1-trillion-ai-winner-164907486.html",
+      "text_len": 2549
+    },
+    "91491895-d161-4dc2-8530-c5a067ca7995": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/is-kimberly-clark-kmb-one-of-the-cheap-nasdaq-stocks-to-buy-right-now-1768816/",
+      "text_len": 3437
+    },
+    "943d2f51-a349-4ae4-949d-83ebb128dac8": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/knows-flaws-because-knows-man-204722212.html",
+      "text_len": 2554
+    },
+    "9464bb63-503c-4c0c-b5fb-16652a4264ea": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4915162-microsoft-looks-cheap-the-cash-flow-says-otherwise",
+      "text_len": 2493
+    },
+    "98e2935f-9939-46ce-b817-07d7d7baac9d": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-5th-most-valuable-public-145000682.html",
+      "text_len": 2680
+    },
+    "9bee0197-c4dc-491c-86d3-192fa15b7fc7": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stocks-red-165000787.html",
+      "text_len": 2758
+    },
+    "9de1882b-89df-4fd4-bff4-91ce3eb3a491": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nebius-40-upside-2026-global-155307908.html",
+      "text_len": 2550
+    },
+    "9ef00dc6-6c41-4362-ac87-1ab5e8852dd1": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/2-quantum-computing-stocks-further-223000452.html",
+      "text_len": 2599
+    },
+    "a05e0eff-881f-47f0-8810-876168a08123": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/markets/private-markets/26/06/53157373/openai-buys-cloud-execution-startup-ona-to-scale-agent-workloads",
+      "text_len": 2488
+    },
+    "a075cdc0-80c0-4f4b-ab49-0f1223f79690": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-stocks-buy-now-nvidia-215000017.html",
+      "text_len": 2870
+    },
+    "a2533d6c-7cf5-43f9-b322-e110dcb9ef7f": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-joining-nasdaq-100-stock-223000133.html",
+      "text_len": 2622
+    },
+    "a30f309f-1cf4-428c-b686-5f46f51d6b77": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4913934-meta-markets-perception-on-ai-capex-seems-misplaced",
+      "text_len": 1934
+    },
+    "a3a10bff-98aa-4db5-9800-739f73a6311e": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-amazon-best-growth-162700904.html",
+      "text_len": 2665
+    },
+    "a6738767-0bdb-43af-a5f2-9612ea4c8f3b": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-price-1-152000444.html",
+      "text_len": 2648
+    },
+    "abc18579-17eb-47ae-96c0-e06b362827f8": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2940073/why-jpmorgan-chase-co-jpm-is-a-top-stock-for-the-long-term?cid=CS-ZC-FT-tale_of_the_tape|zacks_education_focus_list-2940073",
+      "text_len": 549
+    },
+    "ac0d6d3f-a1ef-4baf-8af8-31cbf37172e1": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-ai-cloud-stock-microsoft-193700575.html",
+      "text_len": 2740
+    },
+    "ad56c27b-a646-48be-b2ba-3cf46b651426": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916482-nvidia-rtx-spark-what-i-learned-from-apple-imac",
+      "text_len": 465
+    },
+    "ae5197f4-0c2b-49a6-8208-5a5ee2a827e0": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-bounces-back-dow-173826196.html",
+      "text_len": 2552
+    },
+    "b036cbe6-8fde-49b0-a236-50a69b6b085e": {
+      "status": "ok",
+      "url": "https://acquirersmultiple.com/2026/06/jeremy-granthams-latest-portfolio-microsoft-alphabet-dominate-gmo-holdings/",
+      "text_len": 3268
+    },
+    "b1e34784-4e72-4d50-9a4e-77065dce3a52": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4913945-microsoft-openai-exposure-manageable-and-palantir-competition-contained",
+      "text_len": 1475
+    },
+    "b2937105-19d0-48c8-a897-73a71900a094": {
+      "status": "ok",
+      "url": "https://themarketonline.com.au/market-open-green-friday-tipped-for-asx200-as-oil-dips-while-gold-jumps-2026-05-22/",
+      "text_len": 1845
+    },
+    "b308515d-059b-49a7-9bf9-9b14c0dcc678": {
+      "status": "ok",
+      "url": "https://www.cnbc.com/2026/06/22/alphabet-goog-stock-ai-departures.html",
+      "text_len": 1033
+    },
+    "b4410ec3-fb6a-4d82-9244-0f185d892602": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-meta-may-most-213229588.html",
+      "text_len": 2392
+    },
+    "b464c6a5-d8e8-49f1-958f-fb79cf0adea6": {
+      "status": "failed",
+      "url": "https://www.cnbc.com/2026/06/21/the-ai-trade-has-left-the-hyperscalers-in-the-dust-what-will-it-take-for-that-to-change-.html",
+      "reason": "too_short",
+      "len": 0
+    },
+    "b505c343-f63b-4502-82e6-7ae10e33f8e4": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/energy/articles/microsoft-signs-20-power-deal-161228162.html",
+      "text_len": 2520
+    },
+    "b6babc9c-7d5c-4395-8856-709ea8a84593": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-just-tripled-down-174039272.html",
+      "text_len": 2836
+    },
+    "bbefc649-e154-483d-9235-a89da4a72c23": {
+      "status": "ok",
+      "url": "https://www.manilatimes.net/2026/06/22/tmt-newswire/globenewswire/europe-unveils-a-record-35-new-nvidia-ai-supercomputers/2370134",
+      "text_len": 13577
+    },
+    "be527f48-3fdb-4b6c-bc41-edfac0f26ad7": {
+      "status": "ok",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/wall-street-edges-higher-as-industrial-strength-offsets-tech-volatility-ahead-of-key-earnings/62207/",
+      "text_len": 4035
+    },
+    "c1dcb09c-f73f-46a2-b570-134e9d669cc2": {
+      "status": "ok",
+      "url": "https://www.thehindubusinessline.com/info-tech/tata-electronics-hit-by-ransomware-attack-claiming-to-expose-apple-tesla-trade-secrets/article71135875.ece",
+      "text_len": 4707
+    },
+    "c2ef277a-0e05-4ac0-be98-4af40e5bc78c": {
+      "status": "ok",
+      "url": "https://www.abc.net.au/news/2026-06-13/visualising-elon-musk-trillion-dollar-wealth/106780212",
+      "text_len": 7952
+    },
+    "c39283cd-0321-494b-958a-b0b38343ddb5": {
+      "status": "ok",
+      "url": "https://www.manilatimes.net/2026/06/22/tmt-newswire/globenewswire/nvidia-vera-rubin-delivers-world-class-supercomputers-for-science/2370133",
+      "text_len": 9232
+    },
+    "c4277069-e1fc-4ddf-a780-ed97b7c30ef9": {
+      "status": "ok",
+      "url": "https://www.manilatimes.net/2026/06/22/tmt-newswire/globenewswire/nvidia-announces-halos-for-robotics-the-industrys-first-full-stack-safety-system-for-physical-ai/2370138",
+      "text_len": 12347
+    },
+    "c5720bc5-d957-4f3d-aaec-ead608e56100": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/amds-q1-cash-flow-jump-strengthens-the-case-for-a-higher-multiple-200680752",
+      "text_len": 15758
+    },
+    "cae069ea-bb73-420d-abe7-ca4f0ce85d36": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2939697/jpmorgan-chase-co-jpm-stock-sinks-as-market-gains-heres-why?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2939697",
+      "text_len": 549
+    },
+    "cc2f393f-b986-4efe-939d-26ccb7c7f7ad": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-gives-google-stock-173300559.html",
+      "text_len": 2311
+    },
+    "cc5ec4e8-83ba-47bd-855a-bbd01fa73b1d": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-magnificent-stock-top-performer-142050703.html",
+      "text_len": 2572
+    },
+    "d45795c3-174b-4fe9-b42f-9f2ddc52b2f8": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/Opinion/26/05/52823040/institutional-order-flows-expand-as-technology-and-aerospace-drive-market-activity",
+      "text_len": 5604
+    },
+    "d561acd2-bdcc-46a9-890a-361fca7f4e6b": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/markets-dont-like-mondays-200682603",
+      "text_len": 8004
+    },
+    "d760a155-bb75-4098-a70f-6b7a097ea452": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-looks-unbelievably-cheap-170500860.html",
+      "text_len": 2517
+    },
+    "d794fe97-e98e-4937-86c2-c07c7dc3f724": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-ai-stocks-buy-223000799.html",
+      "text_len": 2569
+    },
+    "d91a23ae-799f-41ac-b368-0b0f957b4076": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/wti-long-traders-emerge-again-200682599",
+      "text_len": 6676
+    },
+    "d9bc3781-1ec9-488f-8087-7ac3ad08492a": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/markets/private-markets/26/05/52754764/jpmorgan-moves-to-reduce-4-billion-exposure-to-private-equity-backed-loans",
+      "text_len": 2230
+    },
+    "dc4c9f14-8645-417f-afb5-5ccc57b70aeb": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-thinks-microsoft-msft-190834894.html",
+      "text_len": 1889
+    },
+    "dc9e4fdb-15cb-4c7d-9930-ec877f2bd3bf": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-best-magnificent-seven-ai-173300250.html",
+      "text_len": 2445
+    },
+    "dd0565b4-052e-41fa-b87b-4d3d8bc02dc9": {
+      "status": "ok",
+      "url": "https://www.investing.com/analysis/intels-apple-deal-could-redefine-the-markets-domestic-chip-narrative-200682434",
+      "text_len": 19799
+    },
+    "deffd853-0eda-43e3-8859-daec133f1696": {
+      "status": "ok",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/reiteration/26/06/53285077/apple-may-add-100-to-higher-end-iphone-models-to-counter-memory-costs-analyst",
+      "text_len": 2193
+    },
+    "df21453a-dd31-40cd-98dc-2cb0403df79e": {
+      "status": "ok",
+      "url": "https://www.insidermonkey.com/blog/microsoft-corporation-msft-is-a-top-ai-stock-in-ken-griffins-portfolio-1779869/",
+      "text_len": 3437
+    },
+    "df68cf89-87b5-4031-af6d-d7053a71ff1e": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-discusses-president-trump-065502933.html",
+      "text_len": 1744
+    },
+    "e222a1f9-876f-4611-8063-2dde883c7997": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2935481/jpmorgan-chase-co-jpm-stock-moves--112-what-you-should-know?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2935481",
+      "text_len": 549
+    },
+    "e23d6017-b2a1-422a-9638-1c4ea7194fc8": {
+      "status": "ok",
+      "url": "https://www.investmentexecutive.com/news/markets/tsx-rises-to-new-highs-u-s-markets-mixed/",
+      "text_len": 3292
+    },
+    "e7304dd5-a88d-4f21-b689-959b13b21fd0": {
+      "status": "ok",
+      "url": "https://www.zacks.com/stock/news/2927888/jpmorgan-chase-co-jpm-stock-slides-as-market-rises-facts-to-know-before-you-trade?cid=CS-ZC-FT-tale_of_the_tape|yseop_template_6-2927888",
+      "text_len": 549
+    },
+    "ea646a8d-bad1-496b-8215-e3f8203d4feb": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-entering-phase-nvidia-102100804.html",
+      "text_len": 2749
+    },
+    "edf11689-35b0-4fee-b44d-804e11e807e8": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-hypergrowth-artificial-intelligence-ai-095000006.html",
+      "text_len": 2619
+    },
+    "ef0b352c-ec10-498c-ba12-e5e91440d81d": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/article/4916635-microsoft-would-not-be-this-cheap-for-long",
+      "text_len": 2252
+    },
+    "ef6719e4-8197-4767-9e88-e39a2c631460": {
+      "status": "ok",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-momentum-collides-with-sticky-inflation-dell-and-micron-lead-as-pce-data-clouds-fed-outlook/62513/",
+      "text_len": 5372
+    },
+    "f55bbb60-6747-40c0-9c79-5b9886d39098": {
+      "status": "ok",
+      "url": "https://seekingalpha.com/news/4602688-google-answers-why-alphabet-rejected-trumps-2b-quantum-funding",
+      "text_len": 265
+    },
+    "f760fece-d379-4c1e-82f4-a21eb500b555": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-sinks-6-amazon-slides-160005432.html",
+      "text_len": 2578
+    },
+    "f7891317-017a-4497-95a8-fcbb086ea704": {
+      "status": "ok",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/big-tech-stock-buybacks-vanish-as-ai-spending-spree-eats-up-cash/article71126661.ece",
+      "text_len": 4224
+    },
+    "f9e42376-4097-4878-989d-2c3b82857dd5": {
+      "status": "ok",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/watching-ai-headlines-daily-own-205503543.html",
+      "text_len": 2886
+    },
+    "fa99bd8e-a94d-4ffc-910d-5cdc1abe3c5a": {
+      "status": "failed",
+      "url": "https://www.cnbc.com/2026/06/11/oracle-shares-tumble-on-earnings-but-theres-a-silver-lining-for-our-ai-chip-and-power-stocks.html",
+      "reason": "too_short",
+      "len": 0
+    },
+    "fb32e82b-fe21-4656-bd17-b3751208e93d": {
+      "status": "ok",
+      "url": "https://alhambrapartners.com/weekly-market-pulse-markets-review/",
+      "text_len": 11350
+    },
+    "fdb9cc80-65a7-41f5-9166-c1c1591d5e71": {
+      "status": "ok",
+      "url": "https://themarketonline.com.au/market-open-jd-vance-hails-great-progress-in-us-iran-talks-in-switzerland-wall-street-tech-slumps-2026-06-23/",
+      "text_len": 2769
+    }
+  },
+  "collection": "embeddings_fulltext",
+  "mode": "subset",
+  "built_on": "2026-06-24T22:03:15.161347Z",
+  "total_attempted": 129,
+  "total_succeeded": 124
+}
